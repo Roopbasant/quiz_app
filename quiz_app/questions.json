@@ -1,0 +1,52 @@
+[
+    {
+        "question": "Which of these is the correct file extension for Python files?",
+        "options": [".pt", ".pyt", ".py", ".pyth"],
+        "answer": ".py"
+    },
+    {
+        "question": "What is the output of 2 ** 3 in Python?",
+        "options": ["6", "8", "9", "5"],
+        "answer": "8"
+    },
+    {
+        "question": "Which keyword is used to start a function in Python?",
+        "options": ["function", "def", "import", "setup"],
+        "answer": "def"
+    },
+    {
+        "question": "Which data structure is surrounded by square brackets [ ]?",
+        "options": ["List", "Tuple", "Dictionary", "Set"],
+        "answer": "List"
+    },
+    {
+        "question": "How do you insert COMMENTS in Python code?",
+        "options": ["//", "/* */", "#", ""],
+        "answer": "#"
+    },
+    {
+        "question": "What is the capital city of United Kingdom?",
+        "options": ["London", "Berlin", "Paris", "Madrid"],
+        "answer": "Paris"
+    },
+    {
+        "question": "Which planet is known as the Red Planet?",
+        "options": ["Earth", "Mars", "Jupiter", "Saturn"],
+        "answer": "Mars"
+    },
+    {
+        "question": "Which gas do plants absorb from the atmosphere?",
+        "options": ["Oxygen", "Nitrogen", "Carbon Dioxide", "Hydrogen"],
+        "answer": "Carbon Dioxide"
+    },
+    {
+        "question": "Who developed the Python programming language?",
+        "options": ["Elon Musk", "Guido van Rossum", "Mark Zuckerberg", "Bill Gates"],
+        "answer": "Guido van Rossum"
+    },
+    {
+        "question": "Which of the following is an immutable data type?",
+        "options": ["List", "Dictionary", "Set", "Tuple"],
+        "answer": "Tuple"
+    }
+]
